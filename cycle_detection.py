@@ -4,7 +4,6 @@ class SinglyLinkedListNode:
         self.next = None
 
 
-# --- COPIAR DESDE AQUÍ PARA HACKERRANK ---
 def has_cycle(head):
     # Si la lista está vacía o tiene un solo nodo sin ciclo
     if head is None or head.next is None:
@@ -24,10 +23,9 @@ def has_cycle(head):
 
     # Si fast llega al final (None), no hay ciclo
     return False
-# --- HASTA AQUÍ ---
 
 
-# Bloque de prueba local para ejecutar en Antigravity
+# Casos de prueba locales
 if __name__ == "__main__":
     # Caso 1: Lista con ciclo (1 -> 2 -> 3 -> vuelve a 2)
     n1 = SinglyLinkedListNode(1)

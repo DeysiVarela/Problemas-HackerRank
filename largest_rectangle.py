@@ -1,4 +1,3 @@
-# --- COPIAR DESDE AQUÍ PARA HACKERRANK ---
 def largestRectangle(h):
     stack = []  # Pila para almacenar índices de edificios en orden creciente de altura
     max_area = 0
@@ -22,10 +21,9 @@ def largestRectangle(h):
         max_area = max(max_area, altura * ancho)
 
     return max_area
-# --- HASTA AQUÍ ---
 
 
-# Bloque de prueba local para ejecutar en Antigravity
+# Casos de prueba locales
 if __name__ == "__main__":
     edificios_1 = [1, 2, 3, 4, 5]
     print("Área máxima [1, 2, 3, 4, 5]:", largestRectangle(edificios_1))  # Esperado: 9
